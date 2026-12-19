@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Entre na sua conta de cliente para agendar um horário.">
+  <title>Entrar | Salão</title>
+  <link rel="stylesheet" href="/static/css/estilo.css?v=17">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="/"><span class="brand-icon" aria-hidden="true">✿</span> SALÃO</a>
+    <nav class="main-nav" aria-label="Navegação principal">
+      <a class="nav-link" href="/">Especialistas</a>
+      <a class="nav-link" href="/cadastro-cliente">Criar conta</a>
+    </nav>
+  </header>
+  <main>
+    <section class="welcome welcome-compact">
+      <p class="eyebrow">ÁREA DO CLIENTE</p>
+      <h1>Que bom ter você <em>de volta.</em></h1>
+      <p class="welcome-text">Entre para continuar e agendar seu horário.</p>
+    </section>
+    <section class="content-section auth-section">
+      <div class="auth-card">
+        $aviso
+        <form class="auth-form" action="/entrar" method="post">
+          <label>E-mail<input type="email" name="email" maxlength="254" autocomplete="email" required></label>
+          <label>Senha<input type="password" name="senha" maxlength="128" autocomplete="current-password" required></label>
+          <button class="button button-submit" type="submit">Entrar</button>
+        </form>
+        <p class="auth-switch">Ainda não tem conta? <a href="/cadastro-cliente">Cadastre-se aqui</a>.</p>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer"><a href="/">← Voltar à página principal</a><span>Área de cliente</span></footer>
+</body>
+</html>

@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Conheça os especialistas, serviços e localização do salão.">
+  <title>Salão | Especialistas e agendamentos</title>
+  <link rel="stylesheet" href="/static/css/estilo.css?v=17">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="/"><span class="brand-icon" aria-hidden="true">✿</span> SALÃO</a>
+    <nav class="main-nav" aria-label="Navegação principal">
+      <a class="nav-link" href="#especialistas">Especialistas</a>
+      <a class="nav-link" href="#agendar">Agendar</a>
+      <a class="nav-link" href="#localizacao">Localização</a>
+      $conta_cliente
+      $conta_administrador
+    </nav>
+  </header>
+
+  <main>
+    <section class="welcome">
+      <p class="eyebrow">SEU MOMENTO, DO SEU JEITO</p>
+      <h1>Beleza que floresce <em>em você.</em></h1>
+      <p class="welcome-text">Conheça nossos especialistas e serviços. Seu próximo momento de cuidado começa aqui.</p>
+      <a class="button" href="#agendar">Agende seu horário</a>
+    </section>
+
+    <section class="content-section" id="especialistas">
+      <div class="section-title">
+        <div>
+          <p class="eyebrow">GENTE QUE CUIDA DE GENTE</p>
+          <h2>Especialistas e serviços</h2>
+        </div>
+        <p class="helper-text">Escolha um profissional e conheça os serviços disponíveis.</p>
+      </div>
+      <div class="expert-list">$profissionais</div>
+    </section>
+
+    <section class="location-section" id="localizacao">
+      <span class="location-icon" aria-hidden="true">⌖</span>
+      <div>
+        <p class="eyebrow">VENHA NOS VISITAR</p>
+        <h2>Localização</h2>
+        <p class="location-address">$endereco</p>
+        <a class="map-link" href="$mapa" target="_blank" rel="noopener noreferrer" $mapa_oculto>Ver no mapa</a>
+      </div>
+    </section>
+
+    <section class="booking-section" id="agendar">
+      <div>
+        <p class="eyebrow">RESERVE SEU MOMENTO</p>
+        <h2>Agende seu horário</h2>
+        <p>Selecione um serviço, profissional, data e horário. A confirmação é automática; cancelamentos pelo site podem ser feitos até 24 horas antes.</p>
+      </div>
+      $aviso
+      $area_agendamento
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a href="/cadastro">Área administrativa</a>
+    <a href="#especialistas">Voltar ao início</a>
+    <span>Bem-vindo ao salão</span>
+  </footer>
+  <script src="/static/js/galeria.js?v=1" defer></script>
+  <script src="/static/js/agendamento.js?v=1" defer></script>
+</body>
+</html>

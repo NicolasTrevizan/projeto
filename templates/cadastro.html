@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Cadastre especialistas, serviços e a localização do salão.">
+  <title>Cadastros | Salão</title>
+  <link rel="stylesheet" href="/static/css/estilo.css?v=17">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="/"><span class="brand-icon" aria-hidden="true">✿</span> SALÃO</a>
+    <nav class="main-nav" aria-label="Navegação principal">
+      <a class="nav-link" href="/">Especialistas</a>
+      <a class="nav-link active" href="/cadastro" aria-current="page">Cadastros</a>
+      <a class="nav-link" href="/editar">Editar</a>
+      <a class="nav-link" href="/#localizacao">Localização</a>
+      $conta_administrador
+    </nav>
+  </header>
+
+  <main>
+    <section class="welcome welcome-compact">
+      <p class="eyebrow">CADASTRO DE PROFISSIONAIS</p>
+      <h1>Cadastre seus <em>especialistas.</em></h1>
+      <p class="welcome-text">Cadastre os especialistas que quiser, adicione até cinco fotos e inclua de 1 a 5 serviços com seus preços. As fotos alternam automaticamente na página principal.</p>
+    </section>
+
+    <section class="content-section form-section" id="novo">
+      <div class="section-title">
+        <div><p class="eyebrow">NOVO CADASTRO</p><h2>Especialista e serviços</h2></div>
+      </div>
+      $aviso
+      <form class="registration-form" action="/cadastro/adicionar" method="post" enctype="multipart/form-data">
+        <label>Nome do especialista<input name="nome" maxlength="120" required></label>
+        <label>Especialidade<input name="especialidade" maxlength="100" placeholder="Ex.: Cabeleireira" required></label>
+        <label class="field-wide">Apresentação curta<input name="apresentacao" maxlength="240" placeholder="Opcional"></label>
+        <label class="field-wide">Fotos do especialista ou do salão
+          <input type="file" name="fotos" accept="image/png,image/jpeg,image/gif,image/webp" multiple>
+          <span class="field-help">Opcional. Selecione até cinco imagens PNG, JPG, GIF ou WEBP, de até 5 MB cada.</span>
+        </label>
+        <label class="field-wide">Área dos serviços
+          <select name="categoria" required><option value="">Escolha uma área</option>$opcoes_categorias</select>
+        </label>
+        <fieldset class="service-fields field-wide">
+          <legend>Serviços e preços (até 5)</legend>
+          <p class="field-help">Preencha o primeiro serviço e preço. Se quiser, use o botão para adicionar mais.</p>
+          $campos_servicos
+          <button class="add-service-button" type="button" data-add-service hidden>＋ Adicionar outro serviço</button>
+        </fieldset>
+        <button class="button button-submit field-wide" type="submit">Cadastrar especialista</button>
+      </form>
+    </section>
+
+    <section class="content-section">
+      <div class="section-title">
+        <div><p class="eyebrow">SEUS CADASTROS</p><h2>Especialistas cadastrados</h2></div>
+        <p class="helper-text">Os dados são guardados somente neste computador.</p>
+      </div>
+      <div class="expert-list">$profissionais</div>
+    </section>
+
+    <section class="content-section location-editor" id="localizacao">
+      <div class="section-title">
+        <div><p class="eyebrow">ENDEREÇO DO SALÃO</p><h2>Localização do salão</h2></div>
+      </div>
+      <p class="helper-text">Defina o endereço e, se quiser, cole o link de compartilhamento do Google Maps.</p>
+      <form class="location-form" action="/cadastro/localizacao" method="post">
+        <label>Endereço<input name="endereco" maxlength="240" value="$endereco" required></label>
+        <label>Link do mapa<input type="url" name="mapa" value="$mapa_input" placeholder="https://maps.google.com/..."></label>
+        <button class="button button-submit" type="submit">Salvar localização</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer"><a href="/">← Voltar para especialistas</a><span>Área administrativa</span></footer>
+  <script src="/static/js/servicos.js?v=2" defer></script>
+  <script src="/static/js/galeria.js?v=1" defer></script>
+</body>
+</html>

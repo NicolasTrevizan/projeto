@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-labelledby="titulo">
+  <title id="titulo">Imagem ilustrativa de especialista de salão</title>
+  <rect width="640" height="480" fill="#f3e4dc"/>
+  <circle cx="493" cy="108" r="73" fill="#dfb78f"/>
+  <path d="M94 480c19-125 95-190 226-190s207 65 226 190" fill="#718168"/>
+  <path d="M225 236c0-92 39-145 97-145s97 53 97 145v40c0 69-43 120-97 120s-97-51-97-120z" fill="#654a3e"/>
+  <path d="M251 226c0-65 28-104 71-104s71 39 71 104v45c0 48-31 81-71 81s-71-33-71-81z" fill="#c98f6e"/>
+  <path d="M250 227c9-64 33-104 72-104 42 0 65 32 72 104-27-18-46-40-55-65-18 35-47 56-89 65z" fill="#49382f"/>
+  <path d="M278 264h13m43 0h13" stroke="#49382f" stroke-width="6" stroke-linecap="round"/>
+  <path d="M306 305c11 9 22 9 33 0" fill="none" stroke="#8d5147" stroke-width="5" stroke-linecap="round"/>
+  <path d="M152 480c12-82 45-133 99-153l69 48 69-48c54 20 87 71 99 153" fill="#fffaf2"/>
+  <path d="m320 375 32 47-32 58-32-58z" fill="#ad6048"/>
+  <text x="320" y="57" fill="#704434" font-family="Georgia,serif" font-size="24" text-anchor="middle">IMAGEM ILUSTRATIVA</text>
+</svg>

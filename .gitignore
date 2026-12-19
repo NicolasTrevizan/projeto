@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+dados/*.db
+dados/*.db-*
+static/imagens/enviadas/*
+!static/imagens/enviadas/.gitkeep
+!.gitkeep

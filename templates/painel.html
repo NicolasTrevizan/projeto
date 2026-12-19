@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="$descricao">
+  <title>$titulo | Salão</title>
+  <link rel="stylesheet" href="/static/css/estilo.css?v=17">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="/"><span class="brand-icon" aria-hidden="true">✿</span> SALÃO</a>
+    <nav class="main-nav" aria-label="Navegação principal">
+      <a class="nav-link" href="/">Página principal</a>
+      $navegacao
+    </nav>
+  </header>
+  <main>
+    <section class="welcome welcome-compact">
+      <p class="eyebrow">SALÃO</p>
+      <h1>$titulo</h1>
+      <p class="welcome-text">$descricao</p>
+    </section>
+    <section class="content-section dashboard-section">
+      $aviso
+      $conteudo
+    </section>
+  </main>
+  <footer class="site-footer"><a href="/">← Voltar à página principal</a><span>Área administrativa</span></footer>
+  <script src="/static/js/confirmar-exclusao.js?v=1" defer></script>
+  <script src="/static/js/cupons.js?v=1" defer></script>
+</body>
+</html>

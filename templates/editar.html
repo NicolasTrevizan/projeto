@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Edite os especialistas, fotos e serviços do salão.">
+  <title>Editar especialistas | Salão</title>
+  <link rel="stylesheet" href="/static/css/estilo.css?v=17">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="/"><span class="brand-icon" aria-hidden="true">✿</span> SALÃO</a>
+    <nav class="main-nav" aria-label="Navegação principal">
+      <a class="nav-link" href="/">Especialistas</a>
+      <a class="nav-link" href="/cadastro">Cadastros</a>
+      <a class="nav-link active" href="/editar" aria-current="page">Editar</a>
+      <a class="nav-link" href="/#localizacao">Localização</a>
+      $conta_administrador
+    </nav>
+  </header>
+
+  <main>
+    <section class="welcome welcome-compact">
+      <p class="eyebrow">ALTERE SEUS CADASTROS</p>
+      <h1>Editar <em>especialistas.</em></h1>
+      <p class="welcome-text">Atualize os especialistas e use os botões para excluir fotos, serviços ou especialistas.</p>
+    </section>
+
+    <section class="content-section edit-section">
+      <p class="helper-text">Troque uma foto usando o campo logo abaixo dela ou adicione fotos novas sem apagar as demais.</p>
+      <p class="helper-text">Você também pode excluir serviços e especialistas. Os agendamentos antigos serão preservados.</p>
+      $aviso
+      <div class="edit-list">$editores_profissionais</div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><a href="/">← Voltar para especialistas</a><span>Área administrativa</span></footer>
+  <script src="/static/js/servicos.js?v=2" defer></script>
+  <script src="/static/js/confirmar-exclusao.js?v=1" defer></script>
+</body>
+</html>

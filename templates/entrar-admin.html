@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Acesso administrativo para gerenciar os cadastros do salão.">
+  <title>Administração | Salão</title>
+  <link rel="stylesheet" href="/static/css/estilo.css?v=17">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="/"><span class="brand-icon" aria-hidden="true">✿</span> SALÃO</a>
+    <nav class="main-nav" aria-label="Navegação principal">
+      <a class="nav-link" href="/">Página principal</a>
+    </nav>
+  </header>
+  <main>
+    <section class="welcome welcome-compact">
+      <p class="eyebrow">ÁREA RESTRITA</p>
+      <h1>Entrar na <em>administração.</em></h1>
+      <p class="welcome-text">Acesse para gerenciar especialistas, serviços e localização.</p>
+    </section>
+    <section class="content-section auth-section">
+      <div class="auth-card">
+        $aviso
+        <form class="auth-form" action="/admin/entrar" method="post">
+          <input type="hidden" name="proxima" value="$proxima">
+          <label>Usuário ou e-mail administrativo<input type="text" name="email" maxlength="254" autocomplete="username" required></label>
+          <label>Senha<input type="password" name="senha" maxlength="128" autocomplete="current-password" required></label>
+          <button class="button button-submit" type="submit">Entrar na administração</button>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer"><a href="/">← Voltar à página principal</a><span>Acesso restrito</span></footer>
+</body>
+</html>
